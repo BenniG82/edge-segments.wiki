@@ -88,11 +88,11 @@
 |Local Number|3|
 |Fields|5|
 |Message-Type|segment_leaderborad|Type "invented" by me :)|
-|Field 0 "unknown_enum"|num: 1; type=0 [Enum]|Either position in leaderboard or index of timings?|
-|Field 1 "unknown_uint32"|num: 2; type=134 [UInt32]|Either position in leaderboard or index of timings?|
+|Field 0 "timer_index"|num: 1; type=0 [Enum]|The index of the timer-information for that ride|
+|Field 1 "unknown_uint32"|num: 2; type=134 [UInt32]|Not present in the actual messages?!|
 |Field 2 "source_activity"|num: 3; type=134 [UInt32]|ID of the Garmin Connect activity|
 |Field 3 "finish_time"|num: 4; type=134 [UInt32]|Time to finish in milliseconds|
-|Field 4 "message_index"|num: 254; type=132 [UInt16]|Don't know exactly what this is|
+|Field 4 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
 
 ### Message
 | Name  | Value | Comment |
