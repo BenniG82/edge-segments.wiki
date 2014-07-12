@@ -143,7 +143,7 @@ TBD
 | ----- | ---- | --- |
 |Type|   Definition||
 |Arch|1||
-|Number|15||
+|Number|150||
 |Local Number|5|
 |Fields|6|
 |Message-Type|segment_track_point|Type "invented" by me :)|
