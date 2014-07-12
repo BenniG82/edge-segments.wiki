@@ -119,18 +119,18 @@
 |Local Number|4|
 |Fields|14|
 |Message-Type|segment_meta_geo|Type "invented" by me :)|
-|Field 0 "segment_start_long"|num: 3; type=133 [SInt32][semicircles]|Longitude of segment start|
-|Field 1 "segment_start_lat"|num: 4; type=133 [SInt32][semicircles]|Latitude of segment start|
-|Field 2 "segment_end_long"|num: 5; type=133 [SInt32][semicircles]|Longitude of segment end|
-|Field 3 "segment_end_lat"|num: 6; type=133 [SInt32][semicircles]|Latitude of segment end|
+|Field 0 "segment_start_lat"|num: 3; type=133 [SInt32][semicircles]|Latitude of segment start|
+|Field 1 "segment_start_long"|num: 4; type=133 [SInt32][semicircles]|Longitude of segment start|
+|Field 2 "segment_end_lat"|num: 5; type=133 [SInt32][semicircles]|Latitude of segment end|
+|Field 3 "segment_end_long"|num: 6; type=133 [SInt32][semicircles]|Longitude of segment end|
 |Field 4 "distance"|num: 9; type=134 [UInt32][centimeters]|Length of the segment|
 |Field 5 "ascent"|num: 21; type=132 [UInt16][meters]|Total ascent|
 |Field 6 "descent"|num: 22; type=132 [UInt16][meters]|Total descent|
 |Field 7 "unknown_enum"|num: 23; type=0 [Enum]|Unknown. Always 2|
-|Field 8 "segment_end_long2"|num: 25; type=133 [SInt32][semicircles]|Longitude of segment end|
-|Field 9 "segment_end_lat2"|num: 26; type=133 [SInt32][semicircles]|Latitude of segment end|
-|Field 10 "segment_start_long2"|num: 27; type=133 [SInt32][semicircles]|Longitude of segment start|
-|Field 11 "segment_start_lat2"|num: 28; type=133 [SInt32][semicircles]|Latitude of segment start|
+|Field 8 "segment_end_lat2"|num: 25; type=133 [SInt32][semicircles]|Latitude of segment end|
+|Field 9 "segment_end_long2"|num: 26; type=133 [SInt32][semicircles]|Longitude of segment end|
+|Field 10 "segment_start_long2"|num: 27; type=133 [SInt32][semicircles]|Latitude of segment start|
+|Field 11 "segment_start_lat2"|num: 28; type=133 [SInt32][semicircles]|Longitude of segment start|
 |Field 12 "segment_uid"|num: 65; type=7 [String]|Segment UID|
 |Field 13 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
 
@@ -147,8 +147,8 @@ TBD
 |Local Number|5|
 |Fields|6|
 |Message-Type|segment_track_point|Type "invented" by me :)|
-|Field 0 "point_long"|num: 1; type=133 [SInt32][semicircles]|Longitude|
-|Field 1 "point_lat"|num: 2; type=133 [SInt32][semicircles]|Latitude|
+|Field 0 "point_lat"|num: 1; type=133 [SInt32][semicircles]|Longitude|
+|Field 1 "point_long"|num: 2; type=133 [SInt32][semicircles]|Latitude|
 |Field 2 "distance"|num: 3; type=134 [UInt32][centimeters]|Length of the segment|
 |Field 3 "elevation"|num: 4; type=132 [UInt16][?!]|Elevation of the point. Unit/Format unknown|
 |Field 4 "timer"|num: 5; type=134 [UInt32][millis]|Time from start to point. Subfields allowed for multiple competitors|
