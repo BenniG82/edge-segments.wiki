@@ -47,6 +47,33 @@
 |Field "software_version"|0|
 
 # Segment Metadata
+## Header No.1 - Name, Length, UID
+### Msg-Definition
+| Name  | Value | Comment |
+| ----- | ---- | --- |
+|Type|   Definition||
+|Arch|1||
+|Number|148||
+|Local Number|2|
+|Fields|6|
+|Message-Type|segment_meta_general|Type "invented" by me :)|
+|Field 0|num: 3; size=1; type=0|Purpose currently unknown, but is always the same|
+|Field 1|num: 0; size=[Length of Segment-Name incl. \0]; type=7|Length always matches Segment-Name (unicode)length+1|
+|Field 2|num: 4; size=4; type=134|
+|Field 3|num: 2; size=1; type=0|
+|Field 4|num: 1; size=33; type=7|Length of the Segment UID|
+|Field 5|num: 6; size=1; type=2|
+
+### Message
+| Name  | Value | Comment |
+| ----- | ---- | --- |
+|Type|   Message||
+|Message-Type|segment_meta_general||
+|References Local Number|2|
+|Fields|6|
+|Field "field 0"|0|
+|Field "software_version"|0|
+
 ## Opponent Timings
 ## Segment Information
 
