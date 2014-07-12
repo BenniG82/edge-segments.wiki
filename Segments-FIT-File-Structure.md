@@ -135,19 +135,21 @@
 |Field 13 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
 
 ### Message
+TBD
+
+## Segment Trackpoint and timing
+### Msg-Definition
 | Name  | Value | Comment |
 | ----- | ---- | --- |
-|Type|   Message||
-|Message-Type|segment_meta_general||
-|References Local Number|3|
+|Type|   Definition||
+|Arch|1||
+|Number|15||
+|Local Number|5|
 |Fields|6|
-|Field "segment_name"|[Segment name]|
-|Field "segment_uid"|[UID]|
-|Field "unknown_enum"|Value always 2|
-|Field "unknown_enum2"|Value always 1|
-|Field "unknown_uint32"|Value always 3680731|
-|Field "unknown_uint8"|Value always 0|
-
-## Segment Information
-
-# Segment Timing Data
+|Message-Type|segment_track_point|Type "invented" by me :)|
+|Field 0 "point_long"|num: 1; type=133 [SInt32][semicircles]|Longitude|
+|Field 1 "point_lat"|num: 2; type=133 [SInt32][semicircles]|Latitude|
+|Field 2 "distance"|num: 3; type=134 [UInt32][centimeters]|Length of the segment|
+|Field 3 "elevation"|num: 4; type=132 [UInt16][?!]|Elevation of the point. Unit/Format unknown|
+|Field 4 "timer"|num: 5; type=134 [UInt32][millis]|Time from start to point. Subfields allowed for multiple competitors|
+|Field 5 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
