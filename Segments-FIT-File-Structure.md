@@ -123,7 +123,7 @@
 |Field 1 "segment_start_lat"|num: 4; type=133 [SInt32][semicircles]|Latitude of segment start|
 |Field 2 "segment_end_long"|num: 5; type=133 [SInt32][semicircles]|Longitude of segment end|
 |Field 3 "segment_end_lat"|num: 6; type=133 [SInt32][semicircles]|Latitude of segment end|
-|Field 4 "length"|num: 9; type=133 [UInt32][centimeters]|Length of the segment|
+|Field 4 "distance"|num: 9; type=133 [UInt32][centimeters]|Length of the segment|
 |Field 5 "ascent"|num: 21; type=132 [UInt16][meters]|Total ascent|
 |Field 6 "descent"|num: 22; type=132 [UInt16][meters]|Total descent|
 |Field 7 "unknown_enum"|num: 23; type=0 [Enum]|Unknown. Always 2|
