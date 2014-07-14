@@ -61,7 +61,7 @@
 |Field 1 "segment_uid"|num: 1; type=7 [String]|Segment UID from garmin-connect (e.g. E9B8A28D1932479D981D5256F8A8BB0E)|
 |Field 2 "unknown_enum"|num: 2; type=0 [Enum]|Unknown. Value always 2|
 |Field 3 "unknown_enum2"|num: 3; type=0 [Enum]|Unknown. Value always 1|
-|Field 4 "unknown_uint32"|num: 4; type=134 [UInt32]|Unknown. Value always 3680731|
+|Field 4 "unknown_uint32"|num: 4; type=134 [UInt32]|Unknown. A user id from connect?|
 |Field 5 "unknown_uint8"|num: 6; type=2 [UInt8]|Unknown. Value always 0|
 
 ### Message
@@ -75,7 +75,7 @@
 |Field "segment_uid"|[UID]|
 |Field "unknown_enum"|Value always 2|
 |Field "unknown_enum2"|Value always 1|
-|Field "unknown_uint32"|Value always 3680731|
+|Field "unknown_uint32"|Exporting user id from connect?|
 |Field "unknown_uint8"|Value always 0|
 
 ## Header No.2 - Leaderboard
