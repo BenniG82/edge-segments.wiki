@@ -128,9 +128,9 @@
 |Field 6 "descent"|num: 22; type=132 [UInt16][meters]|Total descent|
 |Field 7 "unknown_enum"|num: 23; type=0 [Enum]|Unknown. Always 2|
 |Field 8 "segment_end_lat2"|num: 25; type=133 [SInt32][semicircles]|Latitude of segment end|
-|Field 9 "segment_end_long2"|num: 26; type=133 [SInt32][semicircles]|Longitude of segment end|
+|Field 9 "segment_start_lat2"|num: 26; type=133 [SInt32][semicircles]|Longitude of segment end|
 |Field 10 "segment_start_long2"|num: 27; type=133 [SInt32][semicircles]|Latitude of segment start|
-|Field 11 "segment_start_lat2"|num: 28; type=133 [SInt32][semicircles]|Longitude of segment start|
+|Field 11 "segment_end_long2"|num: 28; type=133 [SInt32][semicircles]|Longitude of segment start|
 |Field 12 "segment_uid"|num: 65; type=7 [String]|Segment UID|
 |Field 13 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
 
