@@ -23,4 +23,6 @@ What needs to be done:
   - [X] Retrieve "competitor" GPS-Track/timing.
 - [x] Simplify GPS-Track for Segment **(not needed, this is done by strava)**
 - [x] Find/Create timings for opponents matching the simplified GPS-Track
+- [x] Create a very simple user interface
+- [ ] Create a fancy interactive user inferface
     
