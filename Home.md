@@ -7,14 +7,14 @@ What needs to be done:
 - [x] Take a rough look at the Strava API if all necessary information can be obtained
 - [x] Register an Strava application
 - [x]  Take a rough look at the Garmin Segments file
-- [ ] Make a deeper inspection on the Segments file
-  - [ ] Analyze and document all fit file entries ([[see this|Segments FIT File Structure ]])
-- [ ] Write a sample Segment File generator for some dummy data
-- [ ] Get OAuth working to communicate with Strava
-- [ ] Get segment information from Strava
-  - [ ] Retrieve Metadata
-  - [ ] Retrieve GPS-Track
-  - [ ] Retrieve "opponent" GPS-Track/timing. Work with fixed "opponents" for example always take the segment leader with no option to choose
-- [ ] Simplify GPS-Track for Segment
-- [ ] Find/Create timings for opponents matching the simplified GPS-Track
+- [x] Make a deeper inspection on the Segments file
+  - [x] Analyze and document all fit file entries ([[see this|Segments FIT File Structure ]])
+- [x] Write a sample Segment File generator for some dummy data
+- [ ] Get OAuth working to communicate with Strava *(currently placed back; I'm using my personal token to get all public information)*
+- [x] Get segment information from Strava
+  - [x] Retrieve Metadata
+  - [x] Retrieve GPS-Track
+  - [X] Retrieve "competitor" GPS-Track/timing.
+- [x] Simplify GPS-Track for Segment *(not needed, this is done by strava)*
+- [x] Find/Create timings for opponents matching the simplified GPS-Track
     
