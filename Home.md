@@ -1,4 +1,10 @@
-Welcome to the edge-segments wiki!
+# Welcome to the edge-segments wiki!
+
+## There is no code yet?! This is github, so where is your source?!
+Yes, you are absolutely right :( 
+Unfortunately the FIT SDK I used has a horrible license. I'll have to re-implement the basic stuff to write the FIT-file. Currently I'm focusing on generating a working FIT file, so this has been placed back, but I'll definitely provide my code as soon as I've done the low-level FIT-writing stuff.
+
+***
 
 Here you can find information about my segments creator for Garmin Edge 1000 bike computer.
 
