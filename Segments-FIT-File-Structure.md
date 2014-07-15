@@ -88,7 +88,7 @@
 |Local Number|3|
 |Fields|5|
 |Message-Type|segment_leaderborad|Type "invented" by me :)|
-|Field 0 "timer_index"|num: 1; type=0 [Enum]|The index of the timer-information for that ride|
+|Field 0 "leader_type"|num: 1; type=0 [Enum]|Type of the Leader (0=Segment leader; 1=Personal best; 2="Connection"; 3=Group leader; 4=Challenger; 5 or greater="H"|
 |Field 1 "unknown_uint32"|num: 2; type=134 [UInt32]|Not present in the actual messages?!|
 |Field 2 "source_activity"|num: 3; type=134 [UInt32]|ID of the Garmin Connect activity|
 |Field 3 "finish_time"|num: 4; type=134 [UInt32]|Time to finish in milliseconds|
