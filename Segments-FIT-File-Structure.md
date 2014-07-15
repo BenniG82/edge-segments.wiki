@@ -10,7 +10,7 @@
 |Fields|6|
 |Message-Type|file_id|Well known datatype in FIT SDK, no further inspection|
 
-### Message
+### Sample Message
 | Name  | Value | Comment |
 | ----- | ---- | --- |
 |Type|   Message||
@@ -36,7 +36,7 @@
 |Fields|2|
 |Message-Type|file_creator|Well known datatype in FIT SDK, no further inspection|
 
-### Message
+### Sample Message
 | Name  | Value | Comment |
 | ----- | ---- | --- |
 |Type|   Message||
@@ -61,21 +61,21 @@
 |Field 1 "segment_uid"|num: 1; type=7 [String]|Segment UID from garmin-connect (e.g. E9B8A28D1932479D981D5256F8A8BB0E)|
 |Field 2 "unknown_enum"|num: 2; type=0 [Enum]|Unknown. Value always 2|
 |Field 3 "unknown_enum2"|num: 3; type=0 [Enum]|Unknown. Value always 1|
-|Field 4 "unknown_uint32"|num: 4; type=134 [UInt32]|Unknown. A user id from connect?|
+|Field 4 "unknown_uint32"|num: 4; type=134 [UInt32]|A user id from connect?|
 |Field 5 "unknown_uint8"|num: 6; type=2 [UInt8]|Unknown. Value always 0|
 
-### Message
+### Sample Message
 | Name  | Value | Comment |
 | ----- | ---- | --- |
 |Type|   Message||
 |Message-Type|segment_meta_general||
 |References Local Number|2|
 |Fields|6|
-|Field "segment_name"|[Segment name]|
-|Field "segment_uid"|[UID]|
+|Field "segment_name"|Testsegment für 1000er|
+|Field "segment_uid"|a7e23d28612879d67fbf9d23ac8b33b3|
 |Field "unknown_enum"|Value always 2|
 |Field "unknown_enum2"|Value always 1|
-|Field "unknown_uint32"|Exporting user id from connect?|
+|Field "unknown_uint32"|1234 (Value does not matter)|
 |Field "unknown_uint8"|Value always 0|
 
 ## Header No.2 - Leaderboard
@@ -94,19 +94,8 @@
 |Field 3 "finish_time"|num: 4; type=134 [UInt32]|Time to finish in milliseconds|
 |Field 4 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
 
-### Message
-| Name  | Value | Comment |
-| ----- | ---- | --- |
-|Type|   Message||
-|Message-Type|segment_meta_general||
-|References Local Number|3|
-|Fields|6|
-|Field "segment_name"|[Segment name]|
-|Field "segment_uid"|[UID]|
-|Field "unknown_enum"|Value always 2|
-|Field "unknown_enum2"|Value always 1|
-|Field "unknown_uint32"|Value always 3680731|
-|Field "unknown_uint8"|Value always 0|
+### Sample Message
+TBD
 
 
 ## Header No.3 - Segment Position and Length
@@ -127,14 +116,14 @@
 |Field 5 "ascent"|num: 21; type=132 [UInt16][meters]|Total ascent|
 |Field 6 "descent"|num: 22; type=132 [UInt16][meters]|Total descent|
 |Field 7 "unknown_enum"|num: 23; type=0 [Enum]|Unknown. Always 2|
-|Field 8 "segment_end_lat2"|num: 25; type=133 [SInt32][semicircles]|Latitude of segment end|
-|Field 9 "segment_start_lat2"|num: 26; type=133 [SInt32][semicircles]|Longitude of segment end|
-|Field 10 "segment_start_long2"|num: 27; type=133 [SInt32][semicircles]|Latitude of segment start|
-|Field 11 "segment_end_long2"|num: 28; type=133 [SInt32][semicircles]|Longitude of segment start|
+|Field 8 "segment_max_lat"|num: 25; type=133 [SInt32][semicircles]|Maximum latitude covered by the segment|
+|Field 9 "segment_max_long"|num: 26; type=133 [SInt32][semicircles]|Maximum longitude covered by the segment|
+|Field 10 "segment_min_lat"|num: 27; type=133 [SInt32][semicircles]|Minimum latitude covered by the segment|
+|Field 11 "segment_min_long"|num: 28; type=133 [SInt32][semicircles]|Minimum longitude covered by the segment|
 |Field 12 "segment_uid"|num: 65; type=7 [String]|Segment UID|
 |Field 13 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
 
-### Message
+### Sample Message
 TBD
 
 ## Segment Trackpoint and timing
@@ -150,6 +139,9 @@ TBD
 |Field 0 "point_lat"|num: 1; type=133 [SInt32][semicircles]|Longitude|
 |Field 1 "point_long"|num: 2; type=133 [SInt32][semicircles]|Latitude|
 |Field 2 "distance"|num: 3; type=134 [UInt32][centimeters]|Length of the segment|
-|Field 3 "elevation"|num: 4; type=132 [UInt16][?!]|Elevation of the point. Unit/Format unknown|
+|Field 3 "elevation"|num: 4; type=132 [UInt16][m]|Altitude of the point. Scale 5, Offet 100|
 |Field 4 "timer"|num: 5; type=134 [UInt32][millis]|Time from start to point. Subfields allowed for multiple competitors|
 |Field 5 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
+
+### Sample Message
+TBD
