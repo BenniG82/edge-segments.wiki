@@ -1,3 +1,7 @@
+# File structure
+Below you will find the structure of a segment fit file. There are currently some values with an unknown purpose, so I'm using constant values for them.
+The file structure has been analyzed by using a couple of existing segment files from Garmin Connect. There may be supported messages/message definitions which are not listed here since they are not used by Garmin Connect at the moment.
+
 # General Headers
 ## Header No.1
 ### Msg-Definition
@@ -56,7 +60,7 @@
 |Number|148||
 |Local Number|2|
 |Fields|6|
-|Message-Type|segment_meta_general|Type "invented" by me :)|
+|Message-Type|segment_meta_general|no official name|
 |Field 0 "segment_name"|num: 0; type=7 [String]|Segment Name|
 |Field 1 "segment_uid"|num: 1; type=7 [String]|Segment UID from garmin-connect (e.g. E9B8A28D1932479D981D5256F8A8BB0E)|
 |Field 2 "unknown_enum"|num: 2; type=0 [Enum]|Unknown. Value always 2|
@@ -87,7 +91,7 @@
 |Number|149||
 |Local Number|3|
 |Fields|5|
-|Message-Type|segment_leaderborad|Type "invented" by me :)|
+|Message-Type|segment_leaderborad|no official name|
 |Field 0 "leader_type"|num: 1; type=0 [Enum]|Type of the Leader (0=Segment leader; 1=Personal best; 2="Connection"; 3=Group leader; 4=Challenger; 5 or greater="H"|
 |Field 1 "unknown_uint32"|num: 2; type=134 [UInt32]|Not present in the actual messages?!|
 |Field 2 "source_activity"|num: 3; type=134 [UInt32]|ID of the Garmin Connect activity|
@@ -107,7 +111,7 @@ TBD
 |Number|142||
 |Local Number|4|
 |Fields|14|
-|Message-Type|segment_meta_geo|Type "invented" by me :)|
+|Message-Type|segment_meta_geo|no official name|
 |Field 0 "segment_start_lat"|num: 3; type=133 [SInt32][semicircles]|Latitude of segment start|
 |Field 1 "segment_start_long"|num: 4; type=133 [SInt32][semicircles]|Longitude of segment start|
 |Field 2 "segment_end_lat"|num: 5; type=133 [SInt32][semicircles]|Latitude of segment end|
@@ -135,7 +139,7 @@ TBD
 |Number|150||
 |Local Number|5|
 |Fields|6|
-|Message-Type|segment_track_point|Type "invented" by me :)|
+|Message-Type|segment_track_point|no official name|
 |Field 0 "point_lat"|num: 1; type=133 [SInt32][semicircles]|Longitude|
 |Field 1 "point_long"|num: 2; type=133 [SInt32][semicircles]|Latitude|
 |Field 2 "distance"|num: 3; type=134 [UInt32][centimeters]|Length of the segment|
