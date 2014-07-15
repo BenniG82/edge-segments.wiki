@@ -10,11 +10,11 @@ What needs to be done:
 - [x] Make a deeper inspection on the Segments file
   - [x] Analyze and document all fit file entries ([[see this|Segments FIT File Structure ]])
 - [x] Write a sample Segment File generator for some dummy data
-- [ ] Get OAuth working to communicate with Strava *(currently placed back; I'm using my personal token to get all public information)*
+- [ ] Get OAuth working to communicate with Strava **(currently placed back; I'm using my personal token to get all public information)**
 - [x] Get segment information from Strava
   - [x] Retrieve Metadata
   - [x] Retrieve GPS-Track
   - [X] Retrieve "competitor" GPS-Track/timing.
-- [x] Simplify GPS-Track for Segment *(not needed, this is done by strava)*
+- [x] Simplify GPS-Track for Segment **(not needed, this is done by strava)**
 - [x] Find/Create timings for opponents matching the simplified GPS-Track
     
