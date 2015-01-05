@@ -142,7 +142,7 @@ TBD
 |Message-Type|segment_track_point|(This type name is choosen by me)|
 |Field 0 "point_lat"|num: 1; type=133 [SInt32][semicircles]|Longitude|
 |Field 1 "point_long"|num: 2; type=133 [SInt32][semicircles]|Latitude|
-|Field 2 "distance"|num: 3; type=134 [UInt32][centimeters]|Length of the segment|
+|Field 2 "distance"|num: 3; type=134 [UInt32][centimeters]|Distance from start to point|
 |Field 3 "elevation"|num: 4; type=132 [UInt16][m]|Altitude of the point. Scale 5, Offet 100|
 |Field 4 "timer"|num: 5; type=134 [UInt32][millis]|Time from start to point. Subfields allowed for multiple competitors|
 |Field 5 "message_index"|num: 254; type=132 [UInt16]|Field for the message-counter|
